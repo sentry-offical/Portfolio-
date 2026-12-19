@@ -1,4 +1,4 @@
-window.portfolioBannerFiles = ["banner-01.png","banner-02.png","banner-03.png","banner-04.png","banner-05.png","banner-06.png","banner-07.png","banner-08.png","banner-09.png","Designers (1).png"];
-window.portfolioLogoFiles = ["Copy of Your paragraph text (8).png","Copy of Your paragraph text (9).png","logo-01.webp","logo-02.png","logo-03.webp","logo-04.webp","logo-05.webp"];
-window.portfolioBotFiles = ["bot-01.png","bot-02.png","bot-03.png","bot-04.png","bot-05.png","bot-06.png","bot-07.png"];
-window.portfolioGfxFiles = ["200membergfx.png","server5.png","Untitled.png"];
+window.portfolioBannerFiles = ["1 (1).webp","2.webp","course.webp","image (21).webp","new_-_2026-12-16T190501.698.webp","new_80.webp","overs_customs_3.webp","overs_customs.webp","Untitled_1476_x_811_px_5.webp","Untitled_1476_x_811_px_31.webp","Untitled_1476_x_811_px_32.webp","Your_paragraph_text_7.webp","Your_paragraph_text_8.webp"];
+window.portfolioLogoFiles = ["new_-_2026-12-16T185521.164.webp","new_-_2026-12-16T185626.851.webp","new_29.webp","new_31.webp","new_32.webp","new_34.webp","new_35.webp","new_36.webp","new_37.webp","new_38.webp","new_40.webp","new_41.webp","new_42.webp","new_51.webp","new_53.webp"];
+window.portfolioBotFiles = [];
+window.portfolioGfxFiles = [];

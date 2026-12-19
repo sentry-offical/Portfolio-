@@ -142,14 +142,6 @@ const galleries = [
     cardClass: "logo-card",
     label: "Logo",
   },
-  {
-    grid: botGrid,
-    empty: botEmpty,
-    folder: "assets/bots",
-    names: numberNames("bot", 7),
-    cardClass: "bot-card",
-    label: "Bot",
-  },
 ];
 
 const imageFormats = ["png", "webp", "jpg", "jpeg"];
