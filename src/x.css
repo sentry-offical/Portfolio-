@@ -2,11 +2,11 @@
   --bg: #030303;
   --panel: #000;
   --panel-soft: #000;
-  --line: rgba(4, 134, 226, 0.22);
-  --line-strong: rgba(4, 134, 226, 0.38);
+  --line: rgba(252, 207, 226, 0.22);
+  --line-strong: rgba(252, 207, 226, 0.38);
   --text: #f8f5f5;
   --muted: #aaa2a4;
-  --accent: #0486e2;
+  --accent: #fccfe2;
   --green: #34ff7b;
 }
 * {
@@ -73,10 +73,10 @@ body {
   z-index: 9999;
   width: 20px;
   height: 20px;
-  border: 1px solid #8dccff;
+  border: 1px solid #fccfe2;
   border-radius: 50%;
-  background: rgba(4, 134, 226, 0.58);
-  box-shadow: 0 0 14px rgba(4, 134, 226, 0.34);
+  background: rgba(252, 207, 226, 0.58);
+  box-shadow: 0 0 14px rgba(252, 207, 226, 0.34);
   pointer-events: none;
   transform: translate(-50%, -50%);
 }
@@ -121,9 +121,9 @@ body::before {
 .contact:hover,
 .contact:focus-visible {
   transform: translateY(-2px);
-  border-color: rgba(141, 204, 255, 0.82);
-  background: rgba(4, 134, 226, 0.12);
-  box-shadow: 0 8px 24px rgba(4, 134, 226, 0.16);
+  border-color: rgba(252, 207, 226, 0.82);
+  background: rgba(252, 207, 226, 0.12);
+  box-shadow: 0 8px 24px rgba(252, 207, 226, 0.16);
 }
 .shell {
   position: relative;
@@ -188,15 +188,15 @@ body.entered .contact {
   background:
     radial-gradient(
       circle at var(--glow-x, 50%) var(--glow-y, 50%),
-      rgba(4, 134, 226, 0.42),
-      rgba(4, 134, 226, 0.26) 22%,
-      rgba(4, 134, 226, 0.14) 46%,
+      rgba(252, 207, 226, 0.42),
+      rgba(252, 207, 226, 0.26) 22%,
+      rgba(252, 207, 226, 0.14) 46%,
       transparent 78%
     ),
     linear-gradient(
       135deg,
-      rgba(4, 134, 226, 0.18),
-      rgba(4, 134, 226, 0.055) 45%,
+      rgba(252, 207, 226, 0.18),
+      rgba(252, 207, 226, 0.055) 45%,
       transparent 72%
     );
   opacity: 0;
@@ -205,11 +205,11 @@ body.entered .contact {
 }
 .panel:hover {
   transform: translateY(-3px);
-  border-color: rgba(141, 204, 255, 0.72);
+  border-color: rgba(252, 207, 226, 0.72);
   box-shadow:
     0 28px 45px rgba(0, 0, 0, 0.48),
     inset 0 1px rgba(255, 255, 255, 0.08),
-    0 0 28px rgba(4, 134, 226, 0.12);
+    0 0 28px rgba(252, 207, 226, 0.12);
 }
 .panel:hover::after {
   opacity: 1;
@@ -456,7 +456,7 @@ body.entered .contact {
       0 0 0 0 rgba(255, 255, 255, 0.14);
   }
   50% {
-    border-color: rgba(4, 134, 226, 0.52);
+    border-color: rgba(252, 207, 226, 0.52);
     box-shadow:
       inset 0 -1px rgba(0, 0, 0, 0.4),
       0 0 0 7px rgba(255, 255, 255, 0);
@@ -663,7 +663,7 @@ body.entered .contact {
   display: block;
   overflow: hidden;
   min-height: 117px;
-  border: 1px solid rgba(4, 134, 226, 0.24);
+  border: 1px solid rgba(252, 207, 226, 0.24);
   border-radius: 10px;
   background: #070707;
   opacity: 0;
@@ -679,7 +679,7 @@ body.entered .contact {
   transform: translateY(0) scale(1);
 }
 .banner-card:hover {
-  border-color: rgba(141, 204, 255, 0.75);
+  border-color: rgba(252, 207, 226, 0.75);
   filter: brightness(1.12);
   transform: translateY(-3px) scale(1.015);
 }
@@ -773,14 +773,14 @@ body.entered .contact {
     border-color 180ms ease;
 }
 .music-player:hover {
-  border-color: rgba(141, 204, 255, 0.72);
+  border-color: rgba(252, 207, 226, 0.72);
   transform: translateY(-8px) rotateX(5deg) scale(1.02);
 }
 .album-art {
   width: 64px;
   height: 64px;
   margin-top: 19px;
-  border: 1px solid rgba(4, 134, 226, 0.32);
+  border: 1px solid rgba(252, 207, 226, 0.32);
   border-radius: 10px;
   overflow: hidden;
   background: #050505;
@@ -822,7 +822,7 @@ body.entered .contact {
   margin: 7px 0 0;
   padding: 0;
   border: 0;
-  color: #8dccff;
+  color: #fccfe2;
   background: 0 0;
   font: inherit;
   font-size: 11px;
@@ -839,7 +839,7 @@ body.entered .contact {
   height: 100%;
   border-radius: inherit;
   background: var(--accent);
-  box-shadow: 0 0 10px rgba(4, 134, 226, 0.7);
+  box-shadow: 0 0 10px rgba(252, 207, 226, 0.7);
 }
 .time-row {
   display: flex;
